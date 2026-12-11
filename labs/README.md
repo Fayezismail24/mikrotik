@@ -1,6 +1,6 @@
 # Labs: Hands-On EVE-NG Exercises
 
-> **Status:** 🔄 Lab 1 done, Lab 2 in progress. More labs are added as the course goes.
+> **Status:** 🔄 Lab 1 done, Lab 2 in progress (paused), Lab 3 and Lab 4 started. More labs are added as the course goes.
 
 Each lab is a complete exercise built in EVE-NG with MikroTik CHR, and each one has its own folder:
 
@@ -27,6 +27,8 @@ Every lab README follows the same pattern:
 |---|---|---|---|---|
 | 1 | [DHCP server, bridge and NAT](lab-01-dhcp-bridge-nat/) · [Q&A (33)](lab-01-dhcp-bridge-nat/qa.md) | WAN DHCP client, bridge with 4 LAN ports, DHCP server (pool + network), NAT masquerade, VPCS clients | MTCNA | ✅ Tested |
 | 2 | [VLANs](lab-02-vlans/) · [Q&A (7)](lab-02-vlans/qa.md) | Router R1 + switch SW1 (CHR), trunk on ether2, bridge VLAN filtering, VLANs 20/30/40 with 2 VPCs each, out-of-band management | MTCNA · MTCRE | 🔄 Switch VLANs ✅ · inter-VLAN routing next |
+| 3 | [User Manager](lab-03-user-manager/) | R1 as User Manager (RADIUS server), R2 and R3 as RADIUS clients, VPC4/VPC5 behind them | MTCRE · MTCUME | 📝 Topology built · config next |
+| 4 | [Hotspot](lab-04-hotspot/) | R1 (CHR) hotspot on ether2, Slax Linux browser client, login page, users, profiles, walled garden | MTCNA · MTCUME | 📝 Topology built · config next |
 
 ---
 

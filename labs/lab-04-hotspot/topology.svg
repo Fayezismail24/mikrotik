@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="440" viewBox="0 0 680 440" role="img" aria-labelledby="title desc">
+  <title id="title">Lab 4 topology: Hotspot</title>
+  <desc id="desc">Home router 192.168.1.1 connects through EVE-NG Cloud0 (pnet0) to the Mikrotik node (R1) ether1 as DHCP client. R1 runs a Hotspot on ether2, which connects to a Linux node running Slax 12.2 on e0 as the browser client.</desc>
+  <style>
+    text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .h { font-size: 14px; font-weight: 600; }
+    .s { font-size: 12px; }
+    .lbl { fill: #5F5E5A; }
+    .wire { stroke: #888780; stroke-width: 1; fill: none; }
+    .gray rect { fill: #F1EFE8; stroke: #5F5E5A; }
+    .gray .h { fill: #444441; }
+    .gray .s { fill: #5F5E5A; }
+    .purple rect { fill: #EEEDFE; stroke: #534AB7; }
+    .purple .h { fill: #3C3489; }
+    .purple .s { fill: #534AB7; }
+    .teal rect { fill: #E1F5EE; stroke: #0F6E56; }
+    .teal .h { fill: #085041; }
+    .teal .s { fill: #0F6E56; }
+    @media (prefers-color-scheme: dark) {
+      .lbl { fill: #D3D1C7; }
+      .wire { stroke: #B4B2A9; }
+      .gray rect { fill: #444441; stroke: #B4B2A9; }
+      .gray .h { fill: #F1EFE8; }
+      .gray .s { fill: #D3D1C7; }
+      .purple rect { fill: #3C3489; stroke: #AFA9EC; }
+      .purple .h { fill: #EEEDFE; }
+      .purple .s { fill: #CECBF6; }
+      .teal rect { fill: #085041; stroke: #5DCAA5; }
+      .teal .h { fill: #9FE1CB; }
+      .teal .s { fill: #5DCAA5; }
+    }
+  </style>
+
+  <!-- Home router -->
+  <g class="gray"><rect x="230" y="20" width="220" height="56" rx="8" stroke-width="0.8"/>
+    <text class="h" x="340" y="43" text-anchor="middle">Home router</text>
+    <text class="s" x="340" y="63" text-anchor="middle">192.168.1.1 · real LAN</text></g>
+  <line class="wire" x1="340" y1="76" x2="340" y2="110"/>
+  <text class="s lbl" x="352" y="97">192.168.1.0/24</text>
+
+  <!-- Cloud0 -->
+  <g class="gray"><rect x="230" y="110" width="220" height="56" rx="8" stroke-width="0.8" stroke-dasharray="4 3"/>
+    <text class="h" x="340" y="133" text-anchor="middle">Cloud0 / pnet0</text>
+    <text class="s" x="340" y="153" text-anchor="middle">EVE-NG bridge to home</text></g>
+  <line class="wire" x1="340" y1="166" x2="340" y2="200"/>
+  <text class="s lbl" x="352" y="187">ether1 · DHCP client</text>
+
+  <!-- R1 -->
+  <g class="purple"><rect x="230" y="200" width="220" height="56" rx="8" stroke-width="0.8"/>
+    <text class="h" x="340" y="223" text-anchor="middle">Mikrotik (R1, CHR)</text>
+    <text class="s" x="340" y="243" text-anchor="middle">Hotspot server</text></g>
+  <line class="wire" x1="340" y1="256" x2="340" y2="290"/>
+  <text class="s lbl" x="352" y="277">ether2</text>
+
+  <!-- Hotspot LAN -->
+  <g class="teal"><rect x="170" y="290" width="340" height="130" rx="20" stroke-width="0.8"/>
+    <text class="h" x="340" y="315" text-anchor="middle">Hotspot LAN</text>
+    <text class="s" x="340" y="409" text-anchor="middle">Login page before any access</text></g>
+  <line class="wire" x1="340" y1="322" x2="340" y2="336"/>
+  <text class="s lbl" x="352" y="333">e0</text>
+  <g class="gray"><rect x="250" y="336" width="180" height="56" rx="8" stroke-width="0.8"/>
+    <text class="h" x="340" y="359" text-anchor="middle">Linux (Slax 12.2)</text>
+    <text class="s" x="340" y="379" text-anchor="middle">browser client</text></g>
+</svg>
